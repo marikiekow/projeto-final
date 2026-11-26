@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>clima</title>
+    <title>Previsão do Tempo</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,137 +11,77 @@
     <header>
         <h1>Como está o céu hoje?</h1>
 
-        <div="container">
+        <div id="busca">
 
-        <input type="text" id="campo-texto" placeholder="Buscar um local...">
+        <input type="text" id="txt-busca" placeholder="Buscar um local...">
 
-        <button id="botao">Buscar</button>
+        <button id="btnBuscar">Buscar</button>
 
         </div>
 
     </header>
 
-    <main>
+    <main id="painel">
 
-        <section>
-            <div class="cartao">
+        <section id="atual">
+            <div id="cartao-atual">
 
             <div id="local">
-                <p>Porto Alegre BR</p>
-                <P>14 de novembro de 2026</P>
+                <div id="cidade">Porto Alegre, BR</div>
+                <div id="data">quarta-feira, 5 de nov. de 2026</div>
             </div>
 
-            <div id="inf">
-                <img src="assets/icon-sunny.webp" alt="tempo">
-                <span id="temperatura">25</span>°C
+            <div id="info-atual">
+                <img id="icone-atual" src="assets/icon-sunny.webp" alt="tempo" width="320" height="320">
+                <div id="temperatura-atual"><span id="temperatura">20</span>&deg;</div>
             </div>
 
         </div>
 
-            <div class="condicoes">
-                <div>
-                    <p>Sensação térmica</p>
-                    <p><span id="sensacao-termica">20</span>°C</p>
+            <div id="condicoes">
+                <div class="bloco condicao">
+                    <p class="condicao-titulo">Sensação térmica</p>
+                    <p class="condicao-valor"><span id="sensacao"></span>&deg;</p>
                 </div>
 
-                <div>
-                    <p>Umidade</p>
-                    <p><span id="umidade">58</span>%</p>
+                <div class="bloco condicao">
+                    <p class="condicao-titulo">Umidade</p>
+                    <p class="condicao-valor"><span id="umidade"></span>%</p>
                 </div>
 
-                <div>
-                    <p>Vento</p>
-                    <p id="vento">11,8 km/h</p>
+                <div class="bloco condicao">
+                    <p class="condicao-titulo">Vento</p>
+                    <p class="condicao-valor"><span id="vento"></span> km/h</p>
                 </div>
 
-                <div>
-                    <p>Precipitação</p>
-                    <p id="precipitacao">0 mm</p>
+                <div class="bloco condicao">
+                    <p class="condicao-titulo">Precipitação</p>
+                    <p class="condicao-valor"><span id="precipitacao"></span> mm</p>
                 </div>
 
             </div>
 
         </section>
 
-        <section>
+        <section id="diaria">
 
-            <h2>Previsão Diária</h2>
-            <div id="previsao-dias">
-
-             <div class="cartao-dia">
-                <div class="dia-semana">Ter.</div>
-                <div class="img-clima">
-                    <img src="assets/icon-partly-cloudy.webp" alt="nublado">
-                </div>
-                
-                <div class="temperatura">
-                    <span class="temperatura-maxima">15°C</span>
-                    <span class="temperatura-minima">4°C</span>
-                </div>
-                </div>  
-
-                <div class="cartao-dia">
-                <div class="dia-semana">Qua.</div>
-                <div class="img-clima">
-                    <img src="assets/icon-sunny.webp" alt="ensolarado">
-                </div>
-                
-                <div class="temperatura">
-                    <span class="temperatura-maxima">21°C</span>
-                    <span class="temperatura-minima">16°C</span>
-                </div>
-
-                </div>
-            </div>
+            <h2 class="titulo-secao">Previsão Diária</h2>
+            <div id="dias"></div>
 
         </section>
 
-        <section>
 
-            <div class="previsao-dia">
-            <h2>Previsão por hora</h2>
+        <section id="por-hora">
 
-            <select name="Dia" id="selecao-dia">
-                <option value="dom">Domingo</option>
-                <option value="seg">segunda-feira</option>
-                <option value="ter">Terça-feira</option>
-                <option value="qua">Quarta-feira</option>
-                <option value="qui">Quinta-feira</option>
-                <option value="sex">Sexta-feira</option>
-                <option value="sab">Sábado</option>
-            </select>
+            <div id="por-hora-conteudo">
+            <div id="por-hora-topo">
+            <h2 class="titulo-secao">Previsão por hora</h2>
+
+            <select id="selDia"></select>
 
             </div>
-
-            <div id="previsao-horario">
-                <div class="hora-item">
-
-                <div class="img-clima">
-                    <img src="assets/icon-rain.webp" alt="chuva">
-                </div>
-                
-                <div class="hora">14:00</div>
-                
-                <div class="temperatura">
-                    <span class="valor-temperatura">15°C</span>
-                </div>
-                </div>
-
-                <div class="hora-item">
-
-                <div class="img-clima">
-                 <img src="assets/icon-rain.webp" alt="chuva">
-                 </div>
-               
-                
-                <div class="hora">15:00</div>
-                
-                
-                <div class="temperatura">
-                    <span class="valor-temperatura">17°C</span>
-                </div> 
-                </div>
             </div>
+
         </section>
         
     </main>

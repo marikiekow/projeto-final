@@ -1,0 +1,179 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'DM Sans';
+    font-weight: 300;
+    font-display: swap;
+    src: url('assets/fonts/dm-sans-v16-latin-300.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    font-weight: 500;
+    font-display: swap;
+    src: url('assets/fonts/dm-sans-v16-latin-500.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    font-weight: 600;
+    font-display: swap;
+    src: url('assets/fonts/dm-sans-v16-latin-600.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    font-style: italic;
+    font-weight: 600;
+    font-display: swap;
+    src: url('assets/fonts/dm-sans-v16-latin-600italic.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'DM Sans';
+    font-weight: 700;
+    font-display: swap;
+    src: url('assets/fonts/dm-sans-v16-latin-700.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Bricolage Grotesque';
+    font-weight: 700;
+    font-display: swap;
+    src: url('assets/fonts/bricolage-grotesque-v8-latin-700.woff2') format('woff2');
+}
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(3, 1, 45);
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 500;
+    line-height: 1.2;
+    padding-bottom: 80px;
+}
+
+input, button, select {
+    font-family: 'DM Sans', sans-serif;
+    border: none;
+    width: 100%;
+}
+
+img {
+    max-width: 100%;
+}
+
+.bloco {
+    background-color: rgb(39, 37, 65);
+    border: 1px solid rgb(61, 59, 94);
+}
+
+.titulo-secao {
+    font-size: 20px;
+}
+
+header {
+   display: grid;
+   justify-items: center;   
+   padding-top: 48px;
+   margin-bottom: 32px;
+}
+
+h1 {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-size: 52px;
+    text-align: center;
+    margin-bottom: 48px;
+    max-width: 520px;
+}
+
+#busca {
+    display: grid;
+    gap: 12px 16px;
+    width: 100%;
+    max-width: 656px;
+}
+
+#txtBusca {
+    background: rgb(39, 37, 65) url('assets/images/icon-search.svg') no-repeat 24px center;
+    color: rgb(213, 212, 217);
+    font-size: 20px;
+    padding: 16px 20px 16px 60px;
+    border-radius: 12px;
+}
+
+#txtBusca:focus {
+    outline: 2px solid rgb(213, 212, 217);
+}
+
+#btnBuscar {
+    background-color: rgb(68, 85, 218);
+    color: white;
+    font-size: 20px;
+    padding: 16px 24px;
+    border-radius: 12px;
+    transition: background-color 120ms ease-in-out;
+}
+
+#btnBuscar:hover {
+    background-color: rgb(45, 28, 156);
+    cursor: pointer;
+}
+
+#painel {
+    display: grid;
+    gap:32px;
+    grid-template-areas: 'info-atual' 
+    'diaria' 
+    'por-hora';
+}
+
+#atual{
+    grid-area: atual;
+}
+
+
+#cartao-atual { 
+    display: grid;
+    grid-template-columns: column;
+    align-items: center;
+    gap: 16px;
+    background: url('assets/bg-today-small.webp') no-repeat center/bottom;
+    background-size: cover;
+    background-color: rgb(45, 28, 156);
+    border-radius: 20px;
+    overflow: clip;
+    margin-bottom: 20px;
+    padding: 40px 24px;
+}
+
+.cidade {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 12px
+}
+
+.data {
+    text-align: center;
+    font-size: 16px;
+    color: rgb(213, 212, 217)
+}
+
+#local {
+    text-align: center;
+}
+
+#info-atual {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+#icone-atual {
+    width: 120px;
+    height: auto;
+}
