@@ -162,7 +162,7 @@ h1 {
 #cidade {
     font-size: 28px;
     font-weight: 700;
-    margin-bottom: 12px
+    margin-bottom: 12px;
 }
 
 #data {
@@ -187,7 +187,7 @@ h1 {
 }
 
 #temperatura-atual {
-    font-size: 96px;
+    font-size: 84px;
     font-style: italic;
     line-height: 1;
     font-weight: 600;
@@ -196,7 +196,7 @@ h1 {
 
 #condicoes {
     display: grid;
-    grid-template-columns: repeat (2, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 16px;
 }
 
@@ -226,7 +226,7 @@ h1 {
 
 #dias {
     display: grid;
-    grid-template-columns: repeat (3, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 16px;
     min-height: 166px;
 }
@@ -321,3 +321,53 @@ h1 {
     justify-self: end;
 }
 
+@media (min-width: 768px) {
+    header, main {
+        width: min(calc(100% - 48px), 1216px);
+}
+
+    #busca {
+        grid-template-columns: 1fr auto;
+}
+
+    #cartao-atual {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        background-image: url('assets/bg-today-large.svg');
+        padding-top: 83px;
+        padding-bottom: 83px;
+}
+
+    #condicoes {
+        grid-template-columns: repeat(4, 1fr);
+    }    
+
+    #dias {
+        grid-template-columns: repeat(7, 1fr);
+}
+
+    #selDia {
+        font-size: 16px;
+}
+}
+
+@media (min-width: 1000px) {
+    h1 {
+        max-width: none;
+}
+
+#painel {
+        gap: 48px 32px;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas:
+            'atual atual por-hora'
+            'diaria diaria por-hora';
+}
+
+#por-hora-conteudo {
+        position: absolute;
+        height: 100%;
+        max-height: none;
+}
+}
